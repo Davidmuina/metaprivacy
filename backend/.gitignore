@@ -1,0 +1,19 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Cache de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Carpeta temporal de imagenes procesadas
+temp/
+
+# Variables de entorno
+.env
+
+# Editor / SO
+.DS_Store
+.vscode/
